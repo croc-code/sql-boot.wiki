@@ -2,6 +2,6 @@
 
 e.g.:
 
-* db.production.admin/table/hr._salary/gather_stat
+* db.production.admin/table/hr.*_salary/gather_stat
 * db.test.jdoe/index/hr.persons/reindex
 * repo.master/view/hr.jobs_vw/create
